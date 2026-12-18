@@ -1,3 +1,6 @@
+import java.util.LinkedList;
+import java.util.Queue;
+
 public class MyStack {
     private Queue<Integer> queue1;
     private Queue<Integer> queue2;
