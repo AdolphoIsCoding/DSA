@@ -1,0 +1,9 @@
+# Normalize line endings: LF in the repo, native endings on checkout
+* text=auto
+
+*.java  text diff=java
+*.md    text
+*.py    text diff=python
+
+*.jar   binary
+*.class binary
